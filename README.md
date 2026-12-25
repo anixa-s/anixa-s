@@ -18,3 +18,31 @@
 <!--<img alt="spotify" width="235px" src="https://spotify-github-profile.vercel.app/api/view?uid=315az42hka7jwtwpck3polrmtvwa&cover_image=false" /> -->
 </p>
 <br/><br/>
+
+<div align="center">
+  <!-- Dynamic Typing Header -->
+  <img src="https://demolab.com." alt="Typing SVG" />
+</div>
+
+<p align="center">
+  <!-- Minimalist Monochrome Badges -->
+  <a href="https://github.io">
+    <img src="https://shields.io" alt="Portfolio" />
+  </a>
+  </a>
+  <a href="https://substack.com">
+    <img src="https://shields.io" alt="Substack" />
+  </a>
+  <a href="https://arxiv.org/html/2603.26671v1">
+    <img src="https://shields.io" alt="arXiv" />
+  </a>
+</p>
+
+<div align="center">
+  <!-- Automated Contribution Snake -->
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
+    <img alt="github contribution grid snake animation" src="https://githubusercontent.com">
+  </picture>
+</div>
