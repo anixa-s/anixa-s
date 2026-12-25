@@ -21,7 +21,6 @@
 
 
 <div align="center">
-  <!-- Automated Contribution Snake -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
     <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
