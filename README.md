@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**anixa-s/anixa-s** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p>
+  <!-- <img src="https://raw.githubusercontent.com/coderjojo/coderjojo/master/img/github.gif" width=100>
+  <br><br> -->
+  <samp>
+    Hello, I'm Anika</a> working at <a href=https://mantis.csail.mit.edu>@MIT CSAIL </a>. Interested in learning and exploring more about applied machine learning, continual learning optimization, and managing agents
+  </samp>
+</p>
 
-Here are some ideas to get you started:
+### Connect with me :smiley:
+<a href="https://www.linkedin.com/in/anikaasingh">
+  <img align="left" alt="Anika Singh Linkdin" width="21px" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/099dc12b59179d07d534069bc8551718f786d91a/images/svg/linkedin.svg" />
+</a>
+<a href="https://medium.com/@@anikasingh715)">
+  <img align="left" alt="Anika Singh Medium" width="21px" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/099dc12b59179d07d534069bc8551718f786d91a/images/svg/medium.svg" />
+</a><br/><br/>
+<p align="center">
+<!--<img alt="spotify" width="235px" src="https://spotify-github-profile.vercel.app/api/view?uid=315az42hka7jwtwpck3polrmtvwa&cover_image=false" /> -->
+</p>
+<br/><br/>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!--  ![visitors](https://visitor-badge.glitch.me/badge?page_id=coderjojo/coderjojo) -->
+
+<!-- ![ViewCount](https://views.whatilearened.today/views/github/coderjojo/views.svg) -->
