@@ -22,7 +22,8 @@
 
 <p align="center">
   <img height="170em" src="github-readme-stats-fast.vercel.app/api?username=anixa-s&show_icons=true&theme=transparent&title_color=8B949E&text_color=8B949E&icon_color=6E7681&hide_border=true" alt="anixa-s" />
-  <img height="170em" src="github-readme-stats-fast.vercel.app/api/top-langs/?username=anixa-s&layout=compact&theme=transparent&title_color=8B949E&text_color=8B949E&hide_border=true" alt="anixa-s" />
+  <img height="170em" src="github-stats-extended.vercel.app/api/top-langs/?username=anixa-s&layout=compact&locale=en&theme=transparent&title_color=8B949E&text_color=8B949E&hide_border=true
+" alt="anixa-s" />
 </p>
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anixa-s&" alt="anixa-s" /></p>
 
