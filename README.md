@@ -15,7 +15,7 @@
   <img align="left" alt="Anika Singh Medium" width="21px" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/099dc12b59179d07d534069bc8551718f786d91a/images/svg/medium.svg" />
 </a>
 <a href="https://anixa-s.github.io">
-  <img align="left" alt="Website" width="21px" src="https://iconify.design" />
+  <img align="left" alt="Website" width="21px" src="https://iconify.design](https://icon-sets.iconify.design/?query=website" />
 </a><br/><br/>
 <p align="center">
 </p>
