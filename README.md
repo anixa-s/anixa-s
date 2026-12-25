@@ -3,7 +3,7 @@
   <!-- <img src="https://raw.githubusercontent.com/coderjojo/coderjojo/master/img/github.gif" width=100>
   <br><br> -->
   <samp>
-    Hello, I'm Anika</a> working at <a href=https://mantis.csail.mit.edu>@MIT CSAIL </a>. I am interested in learning and exploring more about applied machine learning, continual learning optimization, and managing agents
+    Hello, I'm Anika</a> working at <a href=https://mantis.csail.mit.edu>@MIT CSAIL </a>. Interested in learning and exploring more about applied machine learning, continual learning optimization, and managing agents
   </samp>
 </p>
 
