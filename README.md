@@ -13,8 +13,7 @@
 </a>
 <a href="https://anixa-s.github.io">
   <img align="left" alt="Website" width="21px" src="./icon/icons8-website-50.png" />
-</a>
-<br/><br/>
+</a><br>
 
 ---
 
