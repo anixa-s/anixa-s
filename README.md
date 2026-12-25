@@ -26,3 +26,11 @@
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=anixa-s&show_icons=true&locale=en" alt="anixa-s" /></p>
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anixa-s&" alt="anixa-s" /></p>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://githubusercontent.com">
+    <source media="(prefers-color-scheme: light)" srcset="https://githubusercontent.com">
+    <img alt="github contribution grid snake animation" src="https://githubusercontent.com">
+  </picture>
+</div>
