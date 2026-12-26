@@ -25,10 +25,6 @@
   <img height="170em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=anixa-s&layout=compact&theme=transparent&title_color=8B949E&text_color=8B949E&hide_border=true&disable_animations=true" alt="anixa-s languages" />
 </p>
 
-<div align="center">
-  <img src="https://demolab.com" alt="GitHub Streak" />
-</div>
-
 <br/>
 
 <div align="center">
