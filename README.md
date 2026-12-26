@@ -4,6 +4,11 @@
   </samp>
 </p>
 
+<samp>
+<a href="https://drive.google.com/file/d/1xUOq2Uq7vL3v9x9PQJ4iG6UMyIyDJVAk/view?usp=share_link">View my resume here</a>
+</samp>
+<br>
+
 ### Connect with me! 💬
 <a href="https://www.linkedin.com/in/anikaasingh">
   <img align="left" alt="Anika Singh LinkedIn" width="21px" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/099dc12b59179d07d534069bc8551718f786d91a/images/svg/linkedin.svg" />
@@ -14,8 +19,6 @@
 <a href="https://anixa-s.github.io">
   <img align="left" alt="Website" width="21px" src="./icon/icons8-website-50.png" />
 </a><br>
-
-<a href="https://drive.google.com/file/d/1xUOq2Uq7vL3v9x9PQJ4iG6UMyIyDJVAk/view?usp=share_link">View my resume here</a>
 
 ---
 
