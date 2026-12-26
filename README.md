@@ -15,6 +15,8 @@
   <img align="left" alt="Website" width="21px" src="./icon/icons8-website-50.png" />
 </a><br>
 
+<a href="https://drive.google.com/file/d/1xUOq2Uq7vL3v9x9PQJ4iG6UMyIyDJVAk/view?usp=share_link">View my resume here</a>
+
 ---
 
 <h3 align="left">Languages and Tools:</h3>
